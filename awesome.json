@@ -706,5 +706,16 @@
             "repo": "opossum"
         },
         "link": "https://github.com/opossum-labs/opossum"
+    },
+    {
+        "name": "dioxus-charts",
+        "description": "SVG-based bar, line, and pie chart components for Dioxus.",
+        "type": "Awesome",
+        "category": "Components",
+        "github": {
+            "username": "dioxus-community",
+            "repo": "dioxus-charts"
+        },
+        "link": null
     }
 ]
