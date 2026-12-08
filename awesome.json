@@ -66,6 +66,17 @@
         "link": "https://lumenblocks.dev"
     },
     {
+        "name": "Oxyn",
+        "description": "Agent UI components for Dioxus and GPUI: composers, thinking states, tool calls, approvals, diffs and full agent-app screens, with a CLI and MCP server to add them to your app.",
+        "type": "Awesome",
+        "category": "Components",
+        "github": {
+            "username": "ismailqureshi72",
+            "repo": "Oxyn"
+        },
+        "link": "https://oxynui.com"
+    },
+    {
         "name": "dioxus-use-js",
         "description": "A macro that generates Rust bindings to JavaScript or TypeScript functions, with compile time checks. No need to use `eval` directly anymore. Works across Web, Desktop, and Mobile — no wasm-bindgen required.",
         "type": "Awesome",
