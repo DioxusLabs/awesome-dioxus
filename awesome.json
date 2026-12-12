@@ -706,5 +706,16 @@
             "repo": "opossum"
         },
         "link": "https://github.com/opossum-labs/opossum"
+    },
+    {
+        "name": "Yakata",
+        "description": "Visual novel launcher and playtime tracker for Windows with VNDB integration",
+        "type": "MadeWith",
+        "category": "App",
+        "github": {
+            "username": "DamianEhrenburg",
+            "repo": "yakata"
+        },
+        "link": null
     }
 ]
