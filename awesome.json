@@ -706,5 +706,16 @@
             "repo": "opossum"
         },
         "link": "https://github.com/opossum-labs/opossum"
-    }
+    },
+    {
+    "name": "dioxus-cell-info",
+    "description": "A Dioxus 0.7 plugin for Android cellular network monitoring. Provides access to 2G, 3G, 4G, and 5G cell information, signal measurements (RSSI, RSRP, RSRQ, SINR), SIM details, and GPS location through a Rust API and JNI bridge. Includes a reactive Dioxus hook and a drive-test example application with real-time monitoring, GPS tracking, statistics, and CSV export.",
+    "type": "Awesome",
+    "category": "Util",
+    "github": {
+        "username": "darixsamani",
+        "repo": "dioxus-cell-info"
+    },
+    "link": "https://crates.io/crates/dioxus-cell-info"
+}
 ]
