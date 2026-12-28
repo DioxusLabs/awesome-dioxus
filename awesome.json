@@ -707,4 +707,16 @@
         },
         "link": "https://github.com/opossum-labs/opossum"
     }
+,
+    {
+        "name": "shadow-design",
+        "description": "A modular, high-performance component library for Dioxus with a design-system foundation: theme tokens and light/dark schemes, 60+ components (forms, overlays, data display, feedback), a WYSIWYG rich-text editor, graph editor and node canvas.",
+        "type": "Awesome",
+        "category": "Components",
+        "github": {
+            "username": "ShadowFenixRaD",
+            "repo": "shadow-design"
+        },
+        "link": "https://source.shadowfenix.net/development/shadow-design"
+    }
 ]
