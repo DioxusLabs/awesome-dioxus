@@ -706,5 +706,15 @@
             "repo": "opossum"
         },
         "link": "https://github.com/opossum-labs/opossum"
+    },
+    {
+        "name": "Wave Player",
+        "description": "Cross-platform audio player with waveform visualization, looping, and segment export.",
+        "type": "MadeWith",
+        "category": "App",
+        "github": {
+            "username": "iqhater",
+            "repo": "https://github.com/iqhater/wave-player"
+        }
     }
 ]
